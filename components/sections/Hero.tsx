@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import Link from "next/link";
 import Magnetic from "@/components/effects/Magnetic";
 import { GithubIcon, LinkedinIcon } from "@/components/icons/BrandIcons";
@@ -10,10 +10,12 @@ import { ArrowRight, FileText } from "lucide-react";
 
 function useRoles(words: string[]) {
   const [index, setIndex] = useState(0);
+  const shouldReduceMotion = useReducedMotion();
   useEffect(() => {
+    if (shouldReduceMotion) return;
     const timer = setInterval(() => setIndex((i) => (i + 1) % words.length), 2400);
     return () => clearInterval(timer);
-  }, [words.length]);
+  }, [words.length, shouldReduceMotion]);
   return words[index];
 }
 
@@ -23,9 +25,9 @@ export default function Hero() {
   return (
     <section className="relative flex min-h-[90vh] items-center justify-center overflow-hidden pt-28 pb-16">
       <div className="aurora pointer-events-none absolute inset-0" />
-      <div className="hero-grid-bg pointer-events-none absolute inset-0" />
+      <div className="hero-grid-bg pointer-events-none absolute inset-0" /><div className="hero-orbit" aria-hidden="true"><div className="hero-orbit__spin"><span /><span /><span /></div></div><style jsx>{`.hero-orbit{position:absolute;left:5%;top:43%;width:clamp(110px,12vw,180px);aspect-ratio:1;perspective:650px;pointer-events:none;opacity:.65}.hero-orbit__spin{position:relative;width:100%;height:100%;transform-style:preserve-3d;animation:orbit-spin 18s linear infinite}.hero-orbit__spin span{position:absolute;inset:0;border:1px solid rgba(56,189,248,.55);border-radius:50%;box-shadow:0 0 20px rgba(56,189,248,.1)}.hero-orbit__spin span:nth-child(1){transform:rotateX(68deg)}.hero-orbit__spin span:nth-child(2){transform:rotateY(68deg)}.hero-orbit__spin span:nth-child(3){transform:rotateY(-68deg)}.hero-orbit__spin:after{content:"";position:absolute;inset:42%;border-radius:50%;background:radial-gradient(circle at 30% 30%,#e0f2fe,#38bdf8 40%,#1d4ed8);box-shadow:0 0 28px rgba(56,189,248,.5)}@keyframes orbit-spin{from{transform:rotateX(20deg) rotateY(0)}to{transform:rotateX(20deg) rotateY(360deg)}}@media(max-width:899px){.hero-orbit{display:none}}@media(prefers-reduced-motion:reduce){.hero-orbit__spin{animation:none;transform:rotateX(20deg) rotateY(25deg)}}`}</style>
 
-      <div className="relative z-[2] mx-auto w-full max-w-[1220px] px-6 text-center">
+      <div className="relative z-[2] mx-auto w-full max-w-[1220px] px-6 text-center motion-reduce:[&>*]:!opacity-100 motion-reduce:[&>*]:!transform-none">
         {/* Availability Badge */}
         <motion.div
           initial={{ opacity: 0, y: 12 }}
@@ -39,10 +41,10 @@ export default function Hero() {
           }}
         >
           <span className="relative flex h-2 w-2">
-            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
+            <span className="animate-ping motion-reduce:animate-none absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
             <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
           </span>
-          <span>Available for Data Scientist, AI/GenAI &amp; Senior Backend roles</span>
+          <span>Open to AI engineering and data science roles</span>
         </motion.div>
 
         {/* Main Headline */}
@@ -54,7 +56,7 @@ export default function Hero() {
         >
           Data Science &amp; AI Systems.
           <br />
-          <span className="text-gradient">Engineered for Enterprise Scale.</span>
+          <span className="text-gradient">From models to working software.</span>
         </motion.h1>
 
         {/* Rotating Multi-Disciplinary Role */}
@@ -67,7 +69,7 @@ export default function Hero() {
         >
           <span style={{ color: "var(--primary)" }}>{"//"}</span>
           <span>{role}</span>
-          <span className="inline-block h-[1.1em] w-0.5 animate-pulse" style={{ background: "var(--primary)" }} />
+          <span className="inline-block h-[1.1em] w-0.5 animate-pulse motion-reduce:animate-none" style={{ background: "var(--primary)" }} />
         </motion.div>
 
         {/* Executive Value Proposition */}
@@ -111,7 +113,7 @@ export default function Hero() {
             }}
           >
             <FileText size={16} style={{ color: "var(--text-dimmer)" }} />
-            <span>3-Year Resume</span>
+            <span>View resume</span>
           </Magnetic>
 
           <div className="flex items-center gap-2">
