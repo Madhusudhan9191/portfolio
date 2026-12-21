@@ -42,7 +42,7 @@ export default function Hero() {
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
             <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
           </span>
-          <span>Available for Data Scientist, AI/GenAI &amp; Senior Backend roles</span>
+          <span>Open to AI engineering and data science roles</span>
         </motion.div>
 
         {/* Main Headline */}
@@ -54,7 +54,7 @@ export default function Hero() {
         >
           Data Science &amp; AI Systems.
           <br />
-          <span className="text-gradient">Engineered for Enterprise Scale.</span>
+          <span className="text-gradient">From models to working software.</span>
         </motion.h1>
 
         {/* Rotating Multi-Disciplinary Role */}
@@ -111,7 +111,7 @@ export default function Hero() {
             }}
           >
             <FileText size={16} style={{ color: "var(--text-dimmer)" }} />
-            <span>3-Year Resume</span>
+            <span>View resume</span>
           </Magnetic>
 
           <div className="flex items-center gap-2">
