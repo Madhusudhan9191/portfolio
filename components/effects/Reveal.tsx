@@ -17,14 +17,13 @@ export default function Reveal({
   once?: boolean;
 }) {
   const shouldReduceMotion = useReducedMotion();
-  if (shouldReduceMotion) return <div className={className}>{children}</div>;
   return (
     <motion.div
       initial={{ opacity: 0, y }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once, amount: 0.2 }}
-      transition={{ duration: 0.7, delay, ease: [0.16, 1, 0.3, 1] }}
-      className={className}
+      transition={{ duration: shouldReduceMotion ? 0 : 0.7, delay: shouldReduceMotion ? 0 : delay, ease: [0.16, 1, 0.3, 1] }}
+      className={"motion-reduce:!opacity-100 motion-reduce:!transform-none " + (className ?? "")}
     >
       {children}
     </motion.div>
