@@ -37,7 +37,7 @@ export default function DisciplinesShowcase() {
             }}
           >
             <Layers size={13} />
-            <span>Core Disciplines · 3 Years of Enterprise Impact</span>
+            <span>Core Disciplines · AI, data and software</span>
           </div>
 
           <h2 className="text-[clamp(28px,4.5vw,50px)] font-bold tracking-tight text-white leading-tight">
@@ -46,7 +46,7 @@ export default function DisciplinesShowcase() {
             <span className="text-gradient">Production Software.</span>
           </h2>
           <p className="mt-4 max-w-2xl text-[16px] leading-relaxed text-slate-300">
-            Senior engineering leaders often struggle to find talent that bridges mathematical data science, modern LLM architectures, and battle-tested production backends. Here is how these three disciplines intersect in my work.
+                      I bring together data science, AI systems and backend engineering to build practical applications.
           </p>
         </Reveal>
 
@@ -163,7 +163,7 @@ export default function DisciplinesShowcase() {
                 <div className="lg:col-span-5 flex flex-col justify-between">
                   <div>
                     <h4 className="mono text-xs font-bold uppercase tracking-wider text-slate-400 mb-4">
-                      Flagship Shipped Implementations
+                      Selected projects
                     </h4>
                     <div className="flex flex-col gap-3.5">
                       {current.flagshipProjects.map((p) => (
@@ -210,7 +210,7 @@ export default function DisciplinesShowcase() {
                       className="inline-flex items-center gap-2 text-sm font-semibold text-white transition-colors hover:text-blue-400"
                     >
                       <Sparkles size={16} className="text-blue-400" />
-                      <span>Browse all 9 production projects with metrics →</span>
+                      <span>Browse all 9 projects with metrics →</span>
                     </Link>
                   </div>
                 </div>
