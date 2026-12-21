@@ -129,7 +129,7 @@ export default function DisciplinesShowcase() {
                       {current.role}
                     </span>
                     <span className="mono text-xs font-medium text-slate-400">
-                      3 Years Continuous Delivery
+                      2+ Years Experience
                     </span>
                   </div>
 
