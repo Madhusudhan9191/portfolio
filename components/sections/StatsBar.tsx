@@ -19,9 +19,9 @@ interface KPIMetric {
 
 const KPI_METRICS: KPIMetric[] = [
   {
-    value: 3,
+    value: 2,
     suffix: "+",
-    label: "3+ Years",
+    label: "2+ Years",
     sublabel: "Cross-Discipline Impact",
     context: "Data Science, AI Systems & Production Software",
     icon: Briefcase,
@@ -42,10 +42,10 @@ const KPI_METRICS: KPIMetric[] = [
   },
   {
     value: 9,
-    suffix: " Systems",
-    label: "9 Systems",
-    sublabel: "Production Implementations",
-    context: "Calibrated ML, hybrid RAG & scalable microservices",
+    suffix: " Projects",
+    label: "9 Projects",
+    sublabel: "Selected case studies",
+    context: "Forecasting, retrieval and analytics systems",
     icon: Layers,
     accent: "#818cf8",
     borderAccent: "rgba(129, 140, 248, 0.25)",
