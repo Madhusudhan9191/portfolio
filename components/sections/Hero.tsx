@@ -69,7 +69,7 @@ export default function Hero() {
         >
           <span style={{ color: "var(--primary)" }}>{"//"}</span>
           <span>{role}</span>
-          <span className="inline-block h-[1.1em] w-0.5 animate-pulse" style={{ background: "var(--primary)" }} />
+          <span className="inline-block h-[1.1em] w-0.5 animate-pulse motion-reduce:animate-none" style={{ background: "var(--primary)" }} />
         </motion.div>
 
         {/* Executive Value Proposition */}
