@@ -9,14 +9,14 @@ import type {
   BlogPost,
 } from "@/types";
 
-export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://portfolio-madhu-9a46.vercel.app";
+export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://madhusuravaram.vercel.app";
 
 export const PERSONAL = {
   name: "Sai Madhu Sudhan Reddy",
   firstName: "Sai Madhu Sudhan",
   roles: ["Data Scientist", "AI / GenAI Engineer", "Software Engineer", "Machine Learning Specialist"],
   tagline:
-    "3 years of engineering impact bridging statistical Data Science, production AI/RAG architectures, and scalable Software Engineering — building calibrated ML pipelines, autonomous agents, and enterprise backends serving 1,000+ users.",
+    "I build AI-powered analytics, retrieval systems, and backend services that turn data into useful decisions.",
   email: "madhusuravaram91@gmail.com",
   linkedin: "https://linkedin.com/in/madhusudhansuravaram",
   linkedinHandle: "/in/madhusudhansuravaram",
@@ -36,7 +36,7 @@ export const NAV_ITEMS: NavItem[] = [
 ];
 
 export const STATS: StatItem[] = [
-  { value: 3, suffix: "+", label: "Years Experience (Data Science, AI & Backend)" },
+  { value: 2, suffix: "+", label: "Years Experience (Data Science, AI & Backend)" },
   { value: 1000, suffix: "+", label: "Users served in production" },
   { value: 9, suffix: "", label: "Production & ML systems shipped" },
   { value: 2, suffix: "", label: "IEEE research publications" },
@@ -44,19 +44,19 @@ export const STATS: StatItem[] = [
 ];
 
 export const ABOUT_JOURNEY = [
-  { label: "Computer Science & AI", detail: "B.Tech, MSRUAS — CGPA 8.0, Specialization in AI & ML" },
-  { label: "Software Engineering (3 Years)", detail: "Kallque Pvt Ltd — enterprise backend microservices & database systems at scale" },
+  { label: "Computer Science & AI", detail: "B.Tech, MSRUAAS - Artificial Intelligence & Machine Learning" },
+  { label: "Software Engineering", detail: "Kallque Pvt Ltd - backend services, database systems and AI-powered analytics" },
   { label: "Data Science & Applied ML", detail: "Conformal uncertainty, LightGBM delay risk, causal inference, and time-series forecasting" },
-  { label: "AI & GenAI Systems", detail: "Production RAG platforms, AST code parsing, autonomous agents, and LLM guardrails" },
+  { label: "AI & GenAI Systems", detail: "Codebase RAG, hybrid retrieval, text-to-SQL and query validation" },
   { label: "IEEE Publications", detail: "2 peer-reviewed research papers on remote physiological sensing and modern AI methodologies" },
   { label: "Google Build with Gemma", detail: "Top 10 nationally, national AI hackathon finalist" },
 ];
 
 export const ABOUT_PARAGRAPHS = [
-  "I operate at the convergence of three disciplines that rarely meet in a single engineer: Data Science, AI Engineering, and Software Engineering. Over 3 years of hands-on impact, I have designed and scaled production backend services for 1,000+ users, engineered enterprise-grade RAG and autonomous agent architectures, and built rigorously calibrated machine learning and time-series forecasting pipelines with statistical guarantees.",
-  "As a Data Scientist, I prioritize empirical discipline over hype: rolling conformal prediction to maintain coverage under non-stationary climate drift, causal A/B testing with CUPED variance reduction, isotonic probability calibration for cost-sensitive logistics dispatch, and dimensional data warehousing.",
-  "As an AI Engineer, I ground large language models in enterprise context: building hybrid multi-language AST code chunkers (<35ms retrieval latency), Qdrant + BM25 reciprocal rank fusion, self-healing SQL generation with AST guardrails, and autonomous tool-using agents.",
-  "As a Software Engineer, I bring production rigor to every model and service: writing clean, tested, containerized services in Python, FastAPI, Java/Spring Boot, PostgreSQL, and Docker, backed by automated unit tests, query optimization, and resilient CI/CD pipelines.",
+  "I work across backend engineering, data science and applied AI. At Kallque, I build services and analytics workflows; my project work explores retrieval, delivery risk and demand forecasting.",
+  "In data science, I build and evaluate delivery-risk and forecasting models, focusing on careful validation, calibration and useful metrics.",
+  "In applied AI, I work on natural-language-to-SQL and codebase RAG, using hybrid retrieval, evaluation and read-only query validation.",
+  "In software engineering, I build APIs and data workflows with Python, FastAPI, SQL and Docker, from implementation through testing and delivery.",
 ];
 
 export const EXPERIENCE: ExperienceItem[] = [
@@ -66,8 +66,11 @@ export const EXPERIENCE: ExperienceItem[] = [
     period: "April 2026 — Present",
     current: true,
     summary:
-      "Lead production backend microservices and database optimization supporting 1,000+ users across the PG Owner and PG Tenant platforms.",
+      "Develop AI-powered database analytics, backend services and data workflows for property management platforms.",
     responsibilities: [
+      "Designed an AI-powered database analytics platform with Python, FastAPI and LLMs for natural-language querying and SQL generation.",
+      "Implemented text-to-SQL with automated query correction and read-only validation across PostgreSQL, MySQL and Oracle.",
+      "Built Python, Pandas and SQL data workflows and Power BI dashboards for occupancy, availability, stays and complaints.",
       "Architected and scaled production Python/FastAPI and SQL backend services serving 1,000+ active production users with 99.9% availability",
       "Led database performance tuning across 13+ core production tables in PostgreSQL & Oracle, indexing high-traffic access paths and cutting query response latency",
       "Owned automated telemetry, logging, and root-cause resolution for 8–15 complex production incidents per month, driving MTTR reductions",
