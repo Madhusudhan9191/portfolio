@@ -23,7 +23,7 @@ export default function Hero() {
   return (
     <section className="relative flex min-h-[90vh] items-center justify-center overflow-hidden pt-28 pb-16">
       <div className="aurora pointer-events-none absolute inset-0" />
-      <div className="hero-grid-bg pointer-events-none absolute inset-0" />
+      <div className="hero-grid-bg pointer-events-none absolute inset-0" /><div className="hero-orbit" aria-hidden="true"><div className="hero-orbit__spin"><span /><span /><span /></div></div><style jsx>{`.hero-orbit{position:absolute;left:5%;top:43%;width:clamp(110px,12vw,180px);aspect-ratio:1;perspective:650px;pointer-events:none;opacity:.65}.hero-orbit__spin{position:relative;width:100%;height:100%;transform-style:preserve-3d;animation:orbit-spin 18s linear infinite}.hero-orbit__spin span{position:absolute;inset:0;border:1px solid rgba(56,189,248,.55);border-radius:50%;box-shadow:0 0 20px rgba(56,189,248,.1)}.hero-orbit__spin span:nth-child(1){transform:rotateX(68deg)}.hero-orbit__spin span:nth-child(2){transform:rotateY(68deg)}.hero-orbit__spin span:nth-child(3){transform:rotateY(-68deg)}.hero-orbit__spin:after{content:"";position:absolute;inset:42%;border-radius:50%;background:radial-gradient(circle at 30% 30%,#e0f2fe,#38bdf8 40%,#1d4ed8);box-shadow:0 0 28px rgba(56,189,248,.5)}@keyframes orbit-spin{from{transform:rotateX(20deg) rotateY(0)}to{transform:rotateX(20deg) rotateY(360deg)}}@media(max-width:899px){.hero-orbit{display:none}}@media(prefers-reduced-motion:reduce){.hero-orbit__spin{animation:none;transform:rotateX(20deg) rotateY(25deg)}}`}</style>
 
       <div className="relative z-[2] mx-auto w-full max-w-[1220px] px-6 text-center">
         {/* Availability Badge */}
