@@ -264,10 +264,10 @@ export default function HomePage() {
                     Career Progression
                   </div>
                   <h3 className="mt-2 text-xl font-bold text-white group-hover:text-blue-400 transition-colors">
-                    3 Years at Kallque Pvt Ltd
+                    Experience at Kallque Pvt Ltd
                   </h3>
                   <p className="mt-3 text-sm text-slate-300 leading-relaxed">
-                    Promotion trajectory across three roles: backend systems engineer, microservice architect, and applied ML lead serving 1,000+ users.
+                    Software engineering across AI-powered analytics, data workflows, and backend systems.
                   </p>
                 </div>
 
@@ -333,7 +333,7 @@ export default function HomePage() {
                     Philosophy, Education &amp; Skills
                   </h3>
                   <p className="mt-3 text-sm text-slate-300 leading-relaxed">
-                    B.Tech in CS &amp; AI from MSRUAS, engineering philosophy on why software rigor makes better data scientists, and the 25+ tools I use daily.
+                    B.Tech in CS &amp; AI from MSRUAS, engineering philosophy on why software rigor makes better data scientists, and the technologies I work with.
                   </p>
                 </div>
 
