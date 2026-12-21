@@ -65,13 +65,13 @@ export default function HomePage() {
               >
                 <span>Curated Systems</span>
                 <span>·</span>
-                <span>Production Portfolio</span>
+                <span>Selected Work</span>
               </div>
               <h2 className="text-[clamp(28px,4vw,46px)] font-bold text-white tracking-tight leading-tight">
                 Featured Flagship Work.
               </h2>
               <p className="mt-3 max-w-xl text-[16px] text-slate-300 leading-relaxed">
-                Three representative implementations demonstrating predictive machine learning, high-precision RAG architectures, and enterprise microservices.
+                Explore forecasting, codebase retrieval and AI-powered database analytics, with metrics and technical details.
               </p>
             </div>
 
@@ -371,7 +371,7 @@ export default function HomePage() {
 
           <Reveal delay={0.08}>
             <p className="mx-auto mt-6 max-w-xl text-[16.5px] leading-relaxed text-slate-300">
-              Open to Data Scientist, AI / GenAI Engineer, and Senior Backend roles. Ready to deliver calibrated production models, RAG architectures, and scalable microservices.
+              Open to AI engineering and data science roles. I bring experience in analytics, retrieval and backend systems.
             </p>
           </Reveal>
 
@@ -398,7 +398,7 @@ export default function HomePage() {
                   background: "var(--bg-elev)",
                 }}
               >
-                View 3-Year Resume
+                View resume
               </Magnetic>
             </div>
           </Reveal>
