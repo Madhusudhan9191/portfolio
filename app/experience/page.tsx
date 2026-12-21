@@ -11,7 +11,7 @@ export default function ExperiencePage() {
         eyebrow="Experience"
         title={
           <>
-            Three years of engineering impact across
+            2+ years of engineering impact across
             <br />
             Data Science, AI Systems & Production Software.
           </>
