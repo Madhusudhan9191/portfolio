@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { useInView } from "framer-motion";
+import { useInView, useReducedMotion } from "framer-motion";
 
 export default function AnimatedCounter({
   value,
@@ -14,6 +14,7 @@ export default function AnimatedCounter({
 }) {
   const ref = useRef<HTMLSpanElement>(null);
   const inView = useInView(ref, { once: true, amount: 0.6 });
+  const shouldReduceMotion = useReducedMotion();
   // Initialize to the real value (not 0) so server-rendered HTML — what
   // crawlers, link-preview bots, and no-JS/slow-connection visitors see —
   // always shows the correct stat. The count-up animation resets to 0 and
@@ -21,7 +22,7 @@ export default function AnimatedCounter({
   const [display, setDisplay] = useState(value);
 
   useEffect(() => {
-    if (!inView) return;
+    if (!inView || shouldReduceMotion) return;
     let start = 0;
     let raf = 0;
     function tick(now: number) {
@@ -33,11 +34,11 @@ export default function AnimatedCounter({
     }
     raf = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(raf);
-  }, [inView, value, duration]);
+  }, [inView, value, duration, shouldReduceMotion]);
 
   return (
     <span ref={ref} className="tabular-nums">
-      {display}
+      {(shouldReduceMotion ? value : display).toLocaleString("en-US")}
       {suffix}
     </span>
   );
