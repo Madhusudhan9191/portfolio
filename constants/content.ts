@@ -79,9 +79,9 @@ export const EXPERIENCE: ExperienceItem[] = [
     tech: ["Python", "FastAPI", "SQL", "PostgreSQL", "Oracle", "Docker", "REST APIs"],
   },
   {
-    role: "Trainee Software & ML Systems Engineer",
+    role: "Software Engineer Trainee",
     company: "Kallque Pvt Ltd",
-    period: "December 2024 — March 2026",
+    period: "April 2024 — March 2026",
     summary:
       "Engineered business validation workflows, automated defect triage logic, and optimized queries across an enterprise Java/Spring Boot stack.",
     responsibilities: [
@@ -91,19 +91,6 @@ export const EXPERIENCE: ExperienceItem[] = [
       "Analyzed relational execution plans, rewritten slow joins, and authored stored procedures for recurring operational reporting",
     ],
     tech: ["Java", "Spring Boot", "SQL", "PostgreSQL", "SonarQube", "Git"],
-  },
-  {
-    role: "Data Science & Software Engineering Intern",
-    company: "Kallque Pvt Ltd",
-    period: "June 2024 — November 2024",
-    summary:
-      "Developed foundational expertise in enterprise backend development, relational schema design, and automated data extraction.",
-    responsibilities: [
-      "Built foundational expertise in enterprise backend development, PostgreSQL schema design, and defect investigation workflows",
-      "Authored automated Python scripts for database migrations, operational data profiling, and regression testing",
-      "Collaborated with senior engineers on query indexing strategies and learned the operational discipline of shipping zero-regression code",
-    ],
-    tech: ["Python", "SQL", "PostgreSQL", "Pandas", "Git"],
   },
 ];
 
